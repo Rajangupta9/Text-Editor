@@ -1,0 +1,2192 @@
+[
+    {
+        "name": "01 Jan",
+        "Bounced": 390,
+        "Clicks": 2761,
+        "Opens": 3777
+    },
+    {
+        "name": "02 Jan",
+        "Bounced": 900,
+        "Clicks": 2932,
+        "Opens": 3610
+    },
+    {
+        "name": "03 Jan",
+        "Bounced": 717,
+        "Clicks": 3286,
+        "Opens": 4329
+    },
+    {
+        "name": "04 Jan",
+        "Bounced": 569,
+        "Clicks": 2978,
+        "Opens": 3141
+    },
+    {
+        "name": "05 Jan",
+        "Bounced": 946,
+        "Clicks": 1427,
+        "Opens": 4095
+    },
+    {
+        "name": "06 Jan",
+        "Bounced": 420,
+        "Clicks": 3473,
+        "Opens": 2841
+    },
+    {
+        "name": "07 Jan",
+        "Bounced": 827,
+        "Clicks": 3430,
+        "Opens": 4049
+    },
+    {
+        "name": "08 Jan",
+        "Bounced": 512,
+        "Clicks": 2690,
+        "Opens": 2792
+    },
+    {
+        "name": "09 Jan",
+        "Bounced": 586,
+        "Clicks": 2416,
+        "Opens": 4157
+    },
+    {
+        "name": "10 Jan",
+        "Bounced": 337,
+        "Clicks": 2706,
+        "Opens": 2863
+    },
+    {
+        "name": "11 Jan",
+        "Bounced": 509,
+        "Clicks": 3473,
+        "Opens": 2570
+    },
+    {
+        "name": "12 Jan",
+        "Bounced": 602,
+        "Clicks": 2526,
+        "Opens": 2481
+    },
+    {
+        "name": "13 Jan",
+        "Bounced": 399,
+        "Clicks": 3384,
+        "Opens": 3722
+    },
+    {
+        "name": "14 Jan",
+        "Bounced": 578,
+        "Clicks": 3381,
+        "Opens": 2335
+    },
+    {
+        "name": "15 Jan",
+        "Bounced": 850,
+        "Clicks": 1207,
+        "Opens": 3301
+    },
+    {
+        "name": "16 Jan",
+        "Bounced": 877,
+        "Clicks": 3446,
+        "Opens": 2915
+    },
+    {
+        "name": "17 Jan",
+        "Bounced": 572,
+        "Clicks": 1996,
+        "Opens": 3687
+    },
+    {
+        "name": "18 Jan",
+        "Bounced": 485,
+        "Clicks": 2622,
+        "Opens": 3793
+    },
+    {
+        "name": "19 Jan",
+        "Bounced": 706,
+        "Clicks": 2730,
+        "Opens": 4107
+    },
+    {
+        "name": "20 Jan",
+        "Bounced": 706,
+        "Clicks": 3355,
+        "Opens": 3566
+    },
+    {
+        "name": "21 Jan",
+        "Bounced": 593,
+        "Clicks": 3241,
+        "Opens": 2432
+    },
+    {
+        "name": "22 Jan",
+        "Bounced": 403,
+        "Clicks": 3448,
+        "Opens": 2905
+    },
+    {
+        "name": "23 Jan",
+        "Bounced": 441,
+        "Clicks": 2254,
+        "Opens": 2828
+    },
+    {
+        "name": "24 Jan",
+        "Bounced": 645,
+        "Clicks": 2524,
+        "Opens": 4086
+    },
+    {
+        "name": "25 Jan",
+        "Bounced": 780,
+        "Clicks": 2388,
+        "Opens": 2355
+    },
+    {
+        "name": "26 Jan",
+        "Bounced": 947,
+        "Clicks": 2510,
+        "Opens": 3434
+    },
+    {
+        "name": "27 Jan",
+        "Bounced": 672,
+        "Clicks": 2846,
+        "Opens": 3663
+    },
+    {
+        "name": "28 Jan",
+        "Bounced": 851,
+        "Clicks": 1027,
+        "Opens": 2799
+    },
+    {
+        "name": "29 Jan",
+        "Bounced": 368,
+        "Clicks": 1985,
+        "Opens": 2280
+    },
+    {
+        "name": "30 Jan",
+        "Bounced": 993,
+        "Clicks": 2533,
+        "Opens": 2052
+    },
+    {
+        "name": "31 Jan",
+        "Bounced": 900,
+        "Clicks": 2177,
+        "Opens": 3154
+    },
+    {
+        "name": "01 Feb",
+        "Bounced": 689,
+        "Clicks": 1417,
+        "Opens": 3817
+    },
+    {
+        "name": "02 Feb",
+        "Bounced": 919,
+        "Clicks": 1344,
+        "Opens": 4379
+    },
+    {
+        "name": "03 Feb",
+        "Bounced": 678,
+        "Clicks": 3374,
+        "Opens": 3329
+    },
+    {
+        "name": "04 Feb",
+        "Bounced": 328,
+        "Clicks": 1826,
+        "Opens": 3947
+    },
+    {
+        "name": "05 Feb",
+        "Bounced": 692,
+        "Clicks": 3208,
+        "Opens": 4463
+    },
+    {
+        "name": "06 Feb",
+        "Bounced": 406,
+        "Clicks": 2589,
+        "Opens": 3271
+    },
+    {
+        "name": "07 Feb",
+        "Bounced": 619,
+        "Clicks": 1447,
+        "Opens": 3379
+    },
+    {
+        "name": "08 Feb",
+        "Bounced": 602,
+        "Clicks": 2575,
+        "Opens": 2257
+    },
+    {
+        "name": "09 Feb",
+        "Bounced": 478,
+        "Clicks": 1000,
+        "Opens": 4447
+    },
+    {
+        "name": "10 Feb",
+        "Bounced": 990,
+        "Clicks": 1111,
+        "Opens": 3725
+    },
+    {
+        "name": "11 Feb",
+        "Bounced": 603,
+        "Clicks": 1475,
+        "Opens": 2756
+    },
+    {
+        "name": "12 Feb",
+        "Bounced": 549,
+        "Clicks": 3483,
+        "Opens": 4423
+    },
+    {
+        "name": "13 Feb",
+        "Bounced": 578,
+        "Clicks": 3099,
+        "Opens": 2746
+    },
+    {
+        "name": "14 Feb",
+        "Bounced": 816,
+        "Clicks": 1181,
+        "Opens": 2928
+    },
+    {
+        "name": "15 Feb",
+        "Bounced": 798,
+        "Clicks": 3295,
+        "Opens": 3306
+    },
+    {
+        "name": "16 Feb",
+        "Bounced": 941,
+        "Clicks": 1907,
+        "Opens": 3517
+    },
+    {
+        "name": "17 Feb",
+        "Bounced": 555,
+        "Clicks": 3437,
+        "Opens": 3606
+    },
+    {
+        "name": "18 Feb",
+        "Bounced": 613,
+        "Clicks": 1849,
+        "Opens": 3942
+    },
+    {
+        "name": "19 Feb",
+        "Bounced": 568,
+        "Clicks": 2007,
+        "Opens": 2931
+    },
+    {
+        "name": "20 Feb",
+        "Bounced": 892,
+        "Clicks": 2534,
+        "Opens": 3850
+    },
+    {
+        "name": "21 Feb",
+        "Bounced": 822,
+        "Clicks": 2887,
+        "Opens": 2819
+    },
+    {
+        "name": "22 Feb",
+        "Bounced": 697,
+        "Clicks": 1231,
+        "Opens": 3384
+    },
+    {
+        "name": "23 Feb",
+        "Bounced": 800,
+        "Clicks": 2968,
+        "Opens": 3903
+    },
+    {
+        "name": "24 Feb",
+        "Bounced": 959,
+        "Clicks": 3256,
+        "Opens": 3572
+    },
+    {
+        "name": "25 Feb",
+        "Bounced": 872,
+        "Clicks": 2086,
+        "Opens": 2717
+    },
+    {
+        "name": "26 Feb",
+        "Bounced": 573,
+        "Clicks": 1608,
+        "Opens": 3651
+    },
+    {
+        "name": "27 Feb",
+        "Bounced": 950,
+        "Clicks": 1248,
+        "Opens": 2051
+    },
+    {
+        "name": "28 Feb",
+        "Bounced": 790,
+        "Clicks": 1730,
+        "Opens": 4309
+    },
+    {
+        "name": "01 Mar",
+        "Bounced": 911,
+        "Clicks": 3489,
+        "Opens": 2866
+    },
+    {
+        "name": "02 Mar",
+        "Bounced": 708,
+        "Clicks": 2059,
+        "Opens": 3944
+    },
+    {
+        "name": "03 Mar",
+        "Bounced": 637,
+        "Clicks": 3245,
+        "Opens": 3238
+    },
+    {
+        "name": "04 Mar",
+        "Bounced": 998,
+        "Clicks": 2316,
+        "Opens": 2643
+    },
+    {
+        "name": "05 Mar",
+        "Bounced": 391,
+        "Clicks": 1368,
+        "Opens": 4184
+    },
+    {
+        "name": "06 Mar",
+        "Bounced": 457,
+        "Clicks": 2100,
+        "Opens": 3527
+    },
+    {
+        "name": "07 Mar",
+        "Bounced": 572,
+        "Clicks": 2248,
+        "Opens": 2382
+    },
+    {
+        "name": "08 Mar",
+        "Bounced": 516,
+        "Clicks": 1352,
+        "Opens": 3721
+    },
+    {
+        "name": "09 Mar",
+        "Bounced": 754,
+        "Clicks": 2980,
+        "Opens": 4018
+    },
+    {
+        "name": "10 Mar",
+        "Bounced": 306,
+        "Clicks": 2866,
+        "Opens": 3048
+    },
+    {
+        "name": "11 Mar",
+        "Bounced": 825,
+        "Clicks": 1443,
+        "Opens": 3654
+    },
+    {
+        "name": "12 Mar",
+        "Bounced": 623,
+        "Clicks": 1183,
+        "Opens": 2978
+    },
+    {
+        "name": "13 Mar",
+        "Bounced": 417,
+        "Clicks": 2929,
+        "Opens": 3004
+    },
+    {
+        "name": "14 Mar",
+        "Bounced": 327,
+        "Clicks": 1429,
+        "Opens": 4195
+    },
+    {
+        "name": "15 Mar",
+        "Bounced": 322,
+        "Clicks": 1895,
+        "Opens": 3978
+    },
+    {
+        "name": "16 Mar",
+        "Bounced": 542,
+        "Clicks": 2928,
+        "Opens": 3732
+    },
+    {
+        "name": "17 Mar",
+        "Bounced": 608,
+        "Clicks": 1771,
+        "Opens": 4261
+    },
+    {
+        "name": "18 Mar",
+        "Bounced": 654,
+        "Clicks": 1911,
+        "Opens": 3627
+    },
+    {
+        "name": "19 Mar",
+        "Bounced": 899,
+        "Clicks": 2765,
+        "Opens": 2743
+    },
+    {
+        "name": "20 Mar",
+        "Bounced": 363,
+        "Clicks": 2156,
+        "Opens": 2641
+    },
+    {
+        "name": "21 Mar",
+        "Bounced": 866,
+        "Clicks": 1379,
+        "Opens": 2791
+    },
+    {
+        "name": "22 Mar",
+        "Bounced": 676,
+        "Clicks": 1567,
+        "Opens": 3895
+    },
+    {
+        "name": "23 Mar",
+        "Bounced": 683,
+        "Clicks": 1728,
+        "Opens": 2396
+    },
+    {
+        "name": "24 Mar",
+        "Bounced": 748,
+        "Clicks": 2809,
+        "Opens": 3453
+    },
+    {
+        "name": "25 Mar",
+        "Bounced": 664,
+        "Clicks": 2972,
+        "Opens": 3241
+    },
+    {
+        "name": "26 Mar",
+        "Bounced": 755,
+        "Clicks": 1524,
+        "Opens": 3444
+    },
+    {
+        "name": "27 Mar",
+        "Bounced": 819,
+        "Clicks": 1931,
+        "Opens": 3353
+    },
+    {
+        "name": "28 Mar",
+        "Bounced": 670,
+        "Clicks": 1598,
+        "Opens": 2205
+    },
+    {
+        "name": "29 Mar",
+        "Bounced": 759,
+        "Clicks": 2079,
+        "Opens": 3037
+    },
+    {
+        "name": "30 Mar",
+        "Bounced": 883,
+        "Clicks": 1410,
+        "Opens": 2441
+    },
+    {
+        "name": "31 Mar",
+        "Bounced": 890,
+        "Clicks": 3076,
+        "Opens": 2648
+    },
+    {
+        "name": "01 Apr",
+        "Bounced": 524,
+        "Clicks": 2042,
+        "Opens": 2421
+    },
+    {
+        "name": "02 Apr",
+        "Bounced": 594,
+        "Clicks": 1606,
+        "Opens": 4468
+    },
+    {
+        "name": "03 Apr",
+        "Bounced": 422,
+        "Clicks": 2865,
+        "Opens": 2037
+    },
+    {
+        "name": "04 Apr",
+        "Bounced": 874,
+        "Clicks": 1062,
+        "Opens": 2148
+    },
+    {
+        "name": "05 Apr",
+        "Bounced": 340,
+        "Clicks": 2653,
+        "Opens": 3954
+    },
+    {
+        "name": "06 Apr",
+        "Bounced": 569,
+        "Clicks": 2346,
+        "Opens": 3746
+    },
+    {
+        "name": "07 Apr",
+        "Bounced": 347,
+        "Clicks": 2944,
+        "Opens": 3291
+    },
+    {
+        "name": "08 Apr",
+        "Bounced": 692,
+        "Clicks": 2489,
+        "Opens": 2778
+    },
+    {
+        "name": "09 Apr",
+        "Bounced": 395,
+        "Clicks": 2182,
+        "Opens": 2610
+    },
+    {
+        "name": "10 Apr",
+        "Bounced": 653,
+        "Clicks": 2113,
+        "Opens": 3507
+    },
+    {
+        "name": "11 Apr",
+        "Bounced": 638,
+        "Clicks": 1262,
+        "Opens": 2564
+    },
+    {
+        "name": "12 Apr",
+        "Bounced": 608,
+        "Clicks": 1305,
+        "Opens": 3685
+    },
+    {
+        "name": "13 Apr",
+        "Bounced": 843,
+        "Clicks": 2279,
+        "Opens": 3928
+    },
+    {
+        "name": "14 Apr",
+        "Bounced": 321,
+        "Clicks": 2272,
+        "Opens": 2355
+    },
+    {
+        "name": "15 Apr",
+        "Bounced": 969,
+        "Clicks": 3370,
+        "Opens": 4348
+    },
+    {
+        "name": "16 Apr",
+        "Bounced": 738,
+        "Clicks": 1369,
+        "Opens": 3726
+    },
+    {
+        "name": "17 Apr",
+        "Bounced": 580,
+        "Clicks": 2190,
+        "Opens": 3381
+    },
+    {
+        "name": "18 Apr",
+        "Bounced": 664,
+        "Clicks": 1603,
+        "Opens": 3671
+    },
+    {
+        "name": "19 Apr",
+        "Bounced": 582,
+        "Clicks": 1901,
+        "Opens": 2431
+    },
+    {
+        "name": "20 Apr",
+        "Bounced": 785,
+        "Clicks": 2787,
+        "Opens": 4291
+    },
+    {
+        "name": "21 Apr",
+        "Bounced": 357,
+        "Clicks": 2445,
+        "Opens": 3712
+    },
+    {
+        "name": "22 Apr",
+        "Bounced": 453,
+        "Clicks": 1831,
+        "Opens": 2564
+    },
+    {
+        "name": "23 Apr",
+        "Bounced": 698,
+        "Clicks": 3147,
+        "Opens": 4342
+    },
+    {
+        "name": "24 Apr",
+        "Bounced": 936,
+        "Clicks": 2356,
+        "Opens": 2775
+    },
+    {
+        "name": "25 Apr",
+        "Bounced": 861,
+        "Clicks": 2152,
+        "Opens": 3695
+    },
+    {
+        "name": "26 Apr",
+        "Bounced": 497,
+        "Clicks": 1278,
+        "Opens": 3493
+    },
+    {
+        "name": "27 Apr",
+        "Bounced": 975,
+        "Clicks": 1511,
+        "Opens": 3270
+    },
+    {
+        "name": "28 Apr",
+        "Bounced": 478,
+        "Clicks": 2210,
+        "Opens": 3859
+    },
+    {
+        "name": "29 Apr",
+        "Bounced": 797,
+        "Clicks": 3028,
+        "Opens": 2898
+    },
+    {
+        "name": "30 Apr",
+        "Bounced": 656,
+        "Clicks": 1380,
+        "Opens": 4073
+    },
+    {
+        "name": "01 May",
+        "Bounced": 512,
+        "Clicks": 3121,
+        "Opens": 2293
+    },
+    {
+        "name": "02 May",
+        "Bounced": 966,
+        "Clicks": 2697,
+        "Opens": 2476
+    },
+    {
+        "name": "03 May",
+        "Bounced": 585,
+        "Clicks": 1186,
+        "Opens": 2460
+    },
+    {
+        "name": "04 May",
+        "Bounced": 684,
+        "Clicks": 3404,
+        "Opens": 3641
+    },
+    {
+        "name": "05 May",
+        "Bounced": 324,
+        "Clicks": 2314,
+        "Opens": 4442
+    },
+    {
+        "name": "06 May",
+        "Bounced": 669,
+        "Clicks": 3257,
+        "Opens": 3569
+    },
+    {
+        "name": "07 May",
+        "Bounced": 462,
+        "Clicks": 3226,
+        "Opens": 3197
+    },
+    {
+        "name": "08 May",
+        "Bounced": 329,
+        "Clicks": 1752,
+        "Opens": 4439
+    },
+    {
+        "name": "09 May",
+        "Bounced": 873,
+        "Clicks": 3056,
+        "Opens": 4377
+    },
+    {
+        "name": "10 May",
+        "Bounced": 877,
+        "Clicks": 2283,
+        "Opens": 2305
+    },
+    {
+        "name": "11 May",
+        "Bounced": 617,
+        "Clicks": 2878,
+        "Opens": 4393
+    },
+    {
+        "name": "12 May",
+        "Bounced": 557,
+        "Clicks": 2445,
+        "Opens": 3918
+    },
+    {
+        "name": "13 May",
+        "Bounced": 500,
+        "Clicks": 2037,
+        "Opens": 3549
+    },
+    {
+        "name": "14 May",
+        "Bounced": 911,
+        "Clicks": 2930,
+        "Opens": 2720
+    },
+    {
+        "name": "15 May",
+        "Bounced": 959,
+        "Clicks": 2173,
+        "Opens": 4141
+    },
+    {
+        "name": "16 May",
+        "Bounced": 358,
+        "Clicks": 3261,
+        "Opens": 3250
+    },
+    {
+        "name": "17 May",
+        "Bounced": 919,
+        "Clicks": 1408,
+        "Opens": 2248
+    },
+    {
+        "name": "18 May",
+        "Bounced": 791,
+        "Clicks": 2725,
+        "Opens": 3855
+    },
+    {
+        "name": "19 May",
+        "Bounced": 662,
+        "Clicks": 1226,
+        "Opens": 2120
+    },
+    {
+        "name": "20 May",
+        "Bounced": 563,
+        "Clicks": 2208,
+        "Opens": 2368
+    },
+    {
+        "name": "21 May",
+        "Bounced": 329,
+        "Clicks": 2987,
+        "Opens": 4382
+    },
+    {
+        "name": "22 May",
+        "Bounced": 995,
+        "Clicks": 1166,
+        "Opens": 4020
+    },
+    {
+        "name": "23 May",
+        "Bounced": 490,
+        "Clicks": 3256,
+        "Opens": 3805
+    },
+    {
+        "name": "24 May",
+        "Bounced": 729,
+        "Clicks": 2940,
+        "Opens": 3388
+    },
+    {
+        "name": "25 May",
+        "Bounced": 769,
+        "Clicks": 1542,
+        "Opens": 3366
+    },
+    {
+        "name": "26 May",
+        "Bounced": 982,
+        "Clicks": 1968,
+        "Opens": 3645
+    },
+    {
+        "name": "27 May",
+        "Bounced": 686,
+        "Clicks": 1798,
+        "Opens": 3835
+    },
+    {
+        "name": "28 May",
+        "Bounced": 880,
+        "Clicks": 1398,
+        "Opens": 4369
+    },
+    {
+        "name": "29 May",
+        "Bounced": 474,
+        "Clicks": 1264,
+        "Opens": 3068
+    },
+    {
+        "name": "30 May",
+        "Bounced": 775,
+        "Clicks": 1884,
+        "Opens": 4221
+    },
+    {
+        "name": "31 May",
+        "Bounced": 322,
+        "Clicks": 2953,
+        "Opens": 3417
+    },
+    {
+        "name": "01 Jun",
+        "Bounced": 449,
+        "Clicks": 2913,
+        "Opens": 3455
+    },
+    {
+        "name": "02 Jun",
+        "Bounced": 344,
+        "Clicks": 2596,
+        "Opens": 4308
+    },
+    {
+        "name": "03 Jun",
+        "Bounced": 701,
+        "Clicks": 1933,
+        "Opens": 2172
+    },
+    {
+        "name": "04 Jun",
+        "Bounced": 329,
+        "Clicks": 2698,
+        "Opens": 2308
+    },
+    {
+        "name": "05 Jun",
+        "Bounced": 472,
+        "Clicks": 2265,
+        "Opens": 3607
+    },
+    {
+        "name": "06 Jun",
+        "Bounced": 303,
+        "Clicks": 2498,
+        "Opens": 3225
+    },
+    {
+        "name": "07 Jun",
+        "Bounced": 617,
+        "Clicks": 1444,
+        "Opens": 2605
+    },
+    {
+        "name": "08 Jun",
+        "Bounced": 903,
+        "Clicks": 3261,
+        "Opens": 2079
+    },
+    {
+        "name": "09 Jun",
+        "Bounced": 442,
+        "Clicks": 1021,
+        "Opens": 2285
+    },
+    {
+        "name": "10 Jun",
+        "Bounced": 366,
+        "Clicks": 2075,
+        "Opens": 4466
+    },
+    {
+        "name": "11 Jun",
+        "Bounced": 726,
+        "Clicks": 1089,
+        "Opens": 2859
+    },
+    {
+        "name": "12 Jun",
+        "Bounced": 595,
+        "Clicks": 2918,
+        "Opens": 3222
+    },
+    {
+        "name": "13 Jun",
+        "Bounced": 680,
+        "Clicks": 2371,
+        "Opens": 2179
+    },
+    {
+        "name": "14 Jun",
+        "Bounced": 558,
+        "Clicks": 1066,
+        "Opens": 3632
+    },
+    {
+        "name": "15 Jun",
+        "Bounced": 581,
+        "Clicks": 2169,
+        "Opens": 2499
+    },
+    {
+        "name": "16 Jun",
+        "Bounced": 847,
+        "Clicks": 2452,
+        "Opens": 3527
+    },
+    {
+        "name": "17 Jun",
+        "Bounced": 755,
+        "Clicks": 2654,
+        "Opens": 2929
+    },
+    {
+        "name": "18 Jun",
+        "Bounced": 508,
+        "Clicks": 1910,
+        "Opens": 3196
+    },
+    {
+        "name": "19 Jun",
+        "Bounced": 660,
+        "Clicks": 2740,
+        "Opens": 2146
+    },
+    {
+        "name": "20 Jun",
+        "Bounced": 539,
+        "Clicks": 2739,
+        "Opens": 3460
+    },
+    {
+        "name": "21 Jun",
+        "Bounced": 661,
+        "Clicks": 1919,
+        "Opens": 2925
+    },
+    {
+        "name": "22 Jun",
+        "Bounced": 741,
+        "Clicks": 2890,
+        "Opens": 3403
+    },
+    {
+        "name": "23 Jun",
+        "Bounced": 400,
+        "Clicks": 1962,
+        "Opens": 3580
+    },
+    {
+        "name": "24 Jun",
+        "Bounced": 657,
+        "Clicks": 2942,
+        "Opens": 4400
+    },
+    {
+        "name": "25 Jun",
+        "Bounced": 916,
+        "Clicks": 1858,
+        "Opens": 3702
+    },
+    {
+        "name": "26 Jun",
+        "Bounced": 585,
+        "Clicks": 3237,
+        "Opens": 4191
+    },
+    {
+        "name": "27 Jun",
+        "Bounced": 336,
+        "Clicks": 1387,
+        "Opens": 2672
+    },
+    {
+        "name": "28 Jun",
+        "Bounced": 440,
+        "Clicks": 1523,
+        "Opens": 2014
+    },
+    {
+        "name": "29 Jun",
+        "Bounced": 919,
+        "Clicks": 1397,
+        "Opens": 2603
+    },
+    {
+        "name": "30 Jun",
+        "Bounced": 620,
+        "Clicks": 1238,
+        "Opens": 4091
+    },
+    {
+        "name": "01 Jul",
+        "Bounced": 713,
+        "Clicks": 2672,
+        "Opens": 3266
+    },
+    {
+        "name": "02 Jul",
+        "Bounced": 544,
+        "Clicks": 2024,
+        "Opens": 3391
+    },
+    {
+        "name": "03 Jul",
+        "Bounced": 906,
+        "Clicks": 2038,
+        "Opens": 2396
+    },
+    {
+        "name": "04 Jul",
+        "Bounced": 616,
+        "Clicks": 1094,
+        "Opens": 3245
+    },
+    {
+        "name": "05 Jul",
+        "Bounced": 920,
+        "Clicks": 3189,
+        "Opens": 3640
+    },
+    {
+        "name": "06 Jul",
+        "Bounced": 850,
+        "Clicks": 2587,
+        "Opens": 3218
+    },
+    {
+        "name": "07 Jul",
+        "Bounced": 484,
+        "Clicks": 1932,
+        "Opens": 2321
+    },
+    {
+        "name": "08 Jul",
+        "Bounced": 421,
+        "Clicks": 1206,
+        "Opens": 3661
+    },
+    {
+        "name": "09 Jul",
+        "Bounced": 937,
+        "Clicks": 2044,
+        "Opens": 2171
+    },
+    {
+        "name": "10 Jul",
+        "Bounced": 824,
+        "Clicks": 1172,
+        "Opens": 3855
+    },
+    {
+        "name": "11 Jul",
+        "Bounced": 682,
+        "Clicks": 2158,
+        "Opens": 4460
+    },
+    {
+        "name": "12 Jul",
+        "Bounced": 379,
+        "Clicks": 3316,
+        "Opens": 3493
+    },
+    {
+        "name": "13 Jul",
+        "Bounced": 617,
+        "Clicks": 2465,
+        "Opens": 3258
+    },
+    {
+        "name": "14 Jul",
+        "Bounced": 620,
+        "Clicks": 2203,
+        "Opens": 3160
+    },
+    {
+        "name": "15 Jul",
+        "Bounced": 960,
+        "Clicks": 2281,
+        "Opens": 2677
+    },
+    {
+        "name": "16 Jul",
+        "Bounced": 401,
+        "Clicks": 2720,
+        "Opens": 2329
+    },
+    {
+        "name": "17 Jul",
+        "Bounced": 737,
+        "Clicks": 1539,
+        "Opens": 3796
+    },
+    {
+        "name": "18 Jul",
+        "Bounced": 398,
+        "Clicks": 2894,
+        "Opens": 3237
+    },
+    {
+        "name": "19 Jul",
+        "Bounced": 617,
+        "Clicks": 2070,
+        "Opens": 2079
+    },
+    {
+        "name": "20 Jul",
+        "Bounced": 736,
+        "Clicks": 1176,
+        "Opens": 3735
+    },
+    {
+        "name": "21 Jul",
+        "Bounced": 889,
+        "Clicks": 1488,
+        "Opens": 4151
+    },
+    {
+        "name": "22 Jul",
+        "Bounced": 833,
+        "Clicks": 2964,
+        "Opens": 3633
+    },
+    {
+        "name": "23 Jul",
+        "Bounced": 766,
+        "Clicks": 2412,
+        "Opens": 2650
+    },
+    {
+        "name": "24 Jul",
+        "Bounced": 558,
+        "Clicks": 2844,
+        "Opens": 4177
+    },
+    {
+        "name": "25 Jul",
+        "Bounced": 875,
+        "Clicks": 2968,
+        "Opens": 4486
+    },
+    {
+        "name": "26 Jul",
+        "Bounced": 848,
+        "Clicks": 2638,
+        "Opens": 3827
+    },
+    {
+        "name": "27 Jul",
+        "Bounced": 390,
+        "Clicks": 1562,
+        "Opens": 3747
+    },
+    {
+        "name": "28 Jul",
+        "Bounced": 564,
+        "Clicks": 1621,
+        "Opens": 4475
+    },
+    {
+        "name": "29 Jul",
+        "Bounced": 771,
+        "Clicks": 2762,
+        "Opens": 3639
+    },
+    {
+        "name": "30 Jul",
+        "Bounced": 727,
+        "Clicks": 1345,
+        "Opens": 2120
+    },
+    {
+        "name": "31 Jul",
+        "Bounced": 577,
+        "Clicks": 1503,
+        "Opens": 3404
+    },
+    {
+        "name": "01 Aug",
+        "Bounced": 944,
+        "Clicks": 3224,
+        "Opens": 2486
+    },
+    {
+        "name": "02 Aug",
+        "Bounced": 834,
+        "Clicks": 3212,
+        "Opens": 3370
+    },
+    {
+        "name": "03 Aug",
+        "Bounced": 348,
+        "Clicks": 2187,
+        "Opens": 4416
+    },
+    {
+        "name": "04 Aug",
+        "Bounced": 528,
+        "Clicks": 1476,
+        "Opens": 3947
+    },
+    {
+        "name": "05 Aug",
+        "Bounced": 681,
+        "Clicks": 2101,
+        "Opens": 3566
+    },
+    {
+        "name": "06 Aug",
+        "Bounced": 969,
+        "Clicks": 2378,
+        "Opens": 2078
+    },
+    {
+        "name": "07 Aug",
+        "Bounced": 556,
+        "Clicks": 1919,
+        "Opens": 4182
+    },
+    {
+        "name": "08 Aug",
+        "Bounced": 745,
+        "Clicks": 1117,
+        "Opens": 3437
+    },
+    {
+        "name": "09 Aug",
+        "Bounced": 616,
+        "Clicks": 1156,
+        "Opens": 4172
+    },
+    {
+        "name": "10 Aug",
+        "Bounced": 647,
+        "Clicks": 1004,
+        "Opens": 4025
+    },
+    {
+        "name": "11 Aug",
+        "Bounced": 966,
+        "Clicks": 3065,
+        "Opens": 4032
+    },
+    {
+        "name": "12 Aug",
+        "Bounced": 384,
+        "Clicks": 1371,
+        "Opens": 2622
+    },
+    {
+        "name": "13 Aug",
+        "Bounced": 316,
+        "Clicks": 1921,
+        "Opens": 4469
+    },
+    {
+        "name": "14 Aug",
+        "Bounced": 929,
+        "Clicks": 2140,
+        "Opens": 3608
+    },
+    {
+        "name": "15 Aug",
+        "Bounced": 931,
+        "Clicks": 2272,
+        "Opens": 3799
+    },
+    {
+        "name": "16 Aug",
+        "Bounced": 999,
+        "Clicks": 2496,
+        "Opens": 3111
+    },
+    {
+        "name": "17 Aug",
+        "Bounced": 812,
+        "Clicks": 2184,
+        "Opens": 4165
+    },
+    {
+        "name": "18 Aug",
+        "Bounced": 814,
+        "Clicks": 3229,
+        "Opens": 2282
+    },
+    {
+        "name": "19 Aug",
+        "Bounced": 977,
+        "Clicks": 1941,
+        "Opens": 3427
+    },
+    {
+        "name": "20 Aug",
+        "Bounced": 668,
+        "Clicks": 2458,
+        "Opens": 2675
+    },
+    {
+        "name": "21 Aug",
+        "Bounced": 629,
+        "Clicks": 2490,
+        "Opens": 2660
+    },
+    {
+        "name": "22 Aug",
+        "Bounced": 370,
+        "Clicks": 2982,
+        "Opens": 2185
+    },
+    {
+        "name": "23 Aug",
+        "Bounced": 660,
+        "Clicks": 3257,
+        "Opens": 2880
+    },
+    {
+        "name": "24 Aug",
+        "Bounced": 931,
+        "Clicks": 3079,
+        "Opens": 2041
+    },
+    {
+        "name": "25 Aug",
+        "Bounced": 345,
+        "Clicks": 2470,
+        "Opens": 3553
+    },
+    {
+        "name": "26 Aug",
+        "Bounced": 696,
+        "Clicks": 1795,
+        "Opens": 3795
+    },
+    {
+        "name": "27 Aug",
+        "Bounced": 527,
+        "Clicks": 2359,
+        "Opens": 2182
+    },
+    {
+        "name": "28 Aug",
+        "Bounced": 870,
+        "Clicks": 2085,
+        "Opens": 3089
+    },
+    {
+        "name": "29 Aug",
+        "Bounced": 639,
+        "Clicks": 3184,
+        "Opens": 3829
+    },
+    {
+        "name": "30 Aug",
+        "Bounced": 871,
+        "Clicks": 2996,
+        "Opens": 2297
+    },
+    {
+        "name": "31 Aug",
+        "Bounced": 814,
+        "Clicks": 1114,
+        "Opens": 4174
+    },
+    {
+        "name": "01 Sep",
+        "Bounced": 816,
+        "Clicks": 3172,
+        "Opens": 2801
+    },
+    {
+        "name": "02 Sep",
+        "Bounced": 991,
+        "Clicks": 1044,
+        "Opens": 3320
+    },
+    {
+        "name": "03 Sep",
+        "Bounced": 371,
+        "Clicks": 2841,
+        "Opens": 3425
+    },
+    {
+        "name": "04 Sep",
+        "Bounced": 567,
+        "Clicks": 1002,
+        "Opens": 2141
+    },
+    {
+        "name": "05 Sep",
+        "Bounced": 380,
+        "Clicks": 2714,
+        "Opens": 2692
+    },
+    {
+        "name": "06 Sep",
+        "Bounced": 325,
+        "Clicks": 2101,
+        "Opens": 4037
+    },
+    {
+        "name": "07 Sep",
+        "Bounced": 549,
+        "Clicks": 3149,
+        "Opens": 2073
+    },
+    {
+        "name": "08 Sep",
+        "Bounced": 401,
+        "Clicks": 2528,
+        "Opens": 2367
+    },
+    {
+        "name": "09 Sep",
+        "Bounced": 462,
+        "Clicks": 1223,
+        "Opens": 4064
+    },
+    {
+        "name": "10 Sep",
+        "Bounced": 464,
+        "Clicks": 1439,
+        "Opens": 3040
+    },
+    {
+        "name": "11 Sep",
+        "Bounced": 488,
+        "Clicks": 2812,
+        "Opens": 2093
+    },
+    {
+        "name": "12 Sep",
+        "Bounced": 701,
+        "Clicks": 1004,
+        "Opens": 2989
+    },
+    {
+        "name": "13 Sep",
+        "Bounced": 546,
+        "Clicks": 2425,
+        "Opens": 2093
+    },
+    {
+        "name": "14 Sep",
+        "Bounced": 400,
+        "Clicks": 1273,
+        "Opens": 3599
+    },
+    {
+        "name": "15 Sep",
+        "Bounced": 681,
+        "Clicks": 1474,
+        "Opens": 4126
+    },
+    {
+        "name": "16 Sep",
+        "Bounced": 476,
+        "Clicks": 1786,
+        "Opens": 3829
+    },
+    {
+        "name": "17 Sep",
+        "Bounced": 975,
+        "Clicks": 2236,
+        "Opens": 3055
+    },
+    {
+        "name": "18 Sep",
+        "Bounced": 829,
+        "Clicks": 1842,
+        "Opens": 2068
+    },
+    {
+        "name": "19 Sep",
+        "Bounced": 535,
+        "Clicks": 3108,
+        "Opens": 3911
+    },
+    {
+        "name": "20 Sep",
+        "Bounced": 500,
+        "Clicks": 1100,
+        "Opens": 3557
+    },
+    {
+        "name": "21 Sep",
+        "Bounced": 621,
+        "Clicks": 2297,
+        "Opens": 3272
+    },
+    {
+        "name": "22 Sep",
+        "Bounced": 597,
+        "Clicks": 3337,
+        "Opens": 3318
+    },
+    {
+        "name": "23 Sep",
+        "Bounced": 780,
+        "Clicks": 2946,
+        "Opens": 3921
+    },
+    {
+        "name": "24 Sep",
+        "Bounced": 626,
+        "Clicks": 2679,
+        "Opens": 3294
+    },
+    {
+        "name": "25 Sep",
+        "Bounced": 401,
+        "Clicks": 1023,
+        "Opens": 3571
+    },
+    {
+        "name": "26 Sep",
+        "Bounced": 586,
+        "Clicks": 1864,
+        "Opens": 2494
+    },
+    {
+        "name": "27 Sep",
+        "Bounced": 585,
+        "Clicks": 3068,
+        "Opens": 3436
+    },
+    {
+        "name": "28 Sep",
+        "Bounced": 849,
+        "Clicks": 3230,
+        "Opens": 3527
+    },
+    {
+        "name": "29 Sep",
+        "Bounced": 951,
+        "Clicks": 2704,
+        "Opens": 2048
+    },
+    {
+        "name": "30 Sep",
+        "Bounced": 435,
+        "Clicks": 2738,
+        "Opens": 3987
+    },
+    {
+        "name": "01 Oct",
+        "Bounced": 355,
+        "Clicks": 2325,
+        "Opens": 3026
+    },
+    {
+        "name": "02 Oct",
+        "Bounced": 797,
+        "Clicks": 1970,
+        "Opens": 3712
+    },
+    {
+        "name": "03 Oct",
+        "Bounced": 426,
+        "Clicks": 1911,
+        "Opens": 3360
+    },
+    {
+        "name": "04 Oct",
+        "Bounced": 347,
+        "Clicks": 3235,
+        "Opens": 3812
+    },
+    {
+        "name": "05 Oct",
+        "Bounced": 977,
+        "Clicks": 1241,
+        "Opens": 2823
+    },
+    {
+        "name": "06 Oct",
+        "Bounced": 601,
+        "Clicks": 1607,
+        "Opens": 4154
+    },
+    {
+        "name": "07 Oct",
+        "Bounced": 804,
+        "Clicks": 2574,
+        "Opens": 3991
+    },
+    {
+        "name": "08 Oct",
+        "Bounced": 602,
+        "Clicks": 2491,
+        "Opens": 2501
+    },
+    {
+        "name": "09 Oct",
+        "Bounced": 558,
+        "Clicks": 2059,
+        "Opens": 3269
+    },
+    {
+        "name": "10 Oct",
+        "Bounced": 912,
+        "Clicks": 1371,
+        "Opens": 2087
+    },
+    {
+        "name": "11 Oct",
+        "Bounced": 985,
+        "Clicks": 2653,
+        "Opens": 2870
+    },
+    {
+        "name": "12 Oct",
+        "Bounced": 676,
+        "Clicks": 2253,
+        "Opens": 3391
+    },
+    {
+        "name": "13 Oct",
+        "Bounced": 437,
+        "Clicks": 3164,
+        "Opens": 3579
+    },
+    {
+        "name": "14 Oct",
+        "Bounced": 411,
+        "Clicks": 2791,
+        "Opens": 2308
+    },
+    {
+        "name": "15 Oct",
+        "Bounced": 995,
+        "Clicks": 2016,
+        "Opens": 3601
+    },
+    {
+        "name": "16 Oct",
+        "Bounced": 749,
+        "Clicks": 2503,
+        "Opens": 3602
+    },
+    {
+        "name": "17 Oct",
+        "Bounced": 433,
+        "Clicks": 1013,
+        "Opens": 4134
+    },
+    {
+        "name": "18 Oct",
+        "Bounced": 399,
+        "Clicks": 2596,
+        "Opens": 3007
+    },
+    {
+        "name": "19 Oct",
+        "Bounced": 637,
+        "Clicks": 1122,
+        "Opens": 3765
+    },
+    {
+        "name": "20 Oct",
+        "Bounced": 790,
+        "Clicks": 2587,
+        "Opens": 3519
+    },
+    {
+        "name": "21 Oct",
+        "Bounced": 895,
+        "Clicks": 3073,
+        "Opens": 2187
+    },
+    {
+        "name": "22 Oct",
+        "Bounced": 568,
+        "Clicks": 2328,
+        "Opens": 3383
+    },
+    {
+        "name": "23 Oct",
+        "Bounced": 464,
+        "Clicks": 2262,
+        "Opens": 4014
+    },
+    {
+        "name": "24 Oct",
+        "Bounced": 587,
+        "Clicks": 2076,
+        "Opens": 3598
+    },
+    {
+        "name": "25 Oct",
+        "Bounced": 505,
+        "Clicks": 2425,
+        "Opens": 4216
+    },
+    {
+        "name": "26 Oct",
+        "Bounced": 795,
+        "Clicks": 1876,
+        "Opens": 3911
+    },
+    {
+        "name": "27 Oct",
+        "Bounced": 354,
+        "Clicks": 2484,
+        "Opens": 4278
+    },
+    {
+        "name": "28 Oct",
+        "Bounced": 522,
+        "Clicks": 1479,
+        "Opens": 2858
+    },
+    {
+        "name": "29 Oct",
+        "Bounced": 531,
+        "Clicks": 3304,
+        "Opens": 2090
+    },
+    {
+        "name": "30 Oct",
+        "Bounced": 573,
+        "Clicks": 1333,
+        "Opens": 2129
+    },
+    {
+        "name": "31 Oct",
+        "Bounced": 750,
+        "Clicks": 3281,
+        "Opens": 2283
+    },
+    {
+        "name": "01 Nov",
+        "Bounced": 744,
+        "Clicks": 2891,
+        "Opens": 4344
+    },
+    {
+        "name": "02 Nov",
+        "Bounced": 448,
+        "Clicks": 3305,
+        "Opens": 4496
+    },
+    {
+        "name": "03 Nov",
+        "Bounced": 466,
+        "Clicks": 1056,
+        "Opens": 3119
+    },
+    {
+        "name": "04 Nov",
+        "Bounced": 465,
+        "Clicks": 1982,
+        "Opens": 2114
+    },
+    {
+        "name": "05 Nov",
+        "Bounced": 546,
+        "Clicks": 1938,
+        "Opens": 4221
+    },
+    {
+        "name": "06 Nov",
+        "Bounced": 975,
+        "Clicks": 2939,
+        "Opens": 3685
+    },
+    {
+        "name": "07 Nov",
+        "Bounced": 991,
+        "Clicks": 1250,
+        "Opens": 3100
+    },
+    {
+        "name": "08 Nov",
+        "Bounced": 458,
+        "Clicks": 1695,
+        "Opens": 2605
+    },
+    {
+        "name": "09 Nov",
+        "Bounced": 649,
+        "Clicks": 2833,
+        "Opens": 2455
+    },
+    {
+        "name": "10 Nov",
+        "Bounced": 401,
+        "Clicks": 1792,
+        "Opens": 4168
+    },
+    {
+        "name": "11 Nov",
+        "Bounced": 736,
+        "Clicks": 2245,
+        "Opens": 3556
+    },
+    {
+        "name": "12 Nov",
+        "Bounced": 648,
+        "Clicks": 2144,
+        "Opens": 2470
+    },
+    {
+        "name": "13 Nov",
+        "Bounced": 670,
+        "Clicks": 1976,
+        "Opens": 2825
+    },
+    {
+        "name": "14 Nov",
+        "Bounced": 790,
+        "Clicks": 2470,
+        "Opens": 3141
+    },
+    {
+        "name": "15 Nov",
+        "Bounced": 693,
+        "Clicks": 3454,
+        "Opens": 2494
+    },
+    {
+        "name": "16 Nov",
+        "Bounced": 821,
+        "Clicks": 2998,
+        "Opens": 4105
+    },
+    {
+        "name": "17 Nov",
+        "Bounced": 667,
+        "Clicks": 2554,
+        "Opens": 3405
+    },
+    {
+        "name": "18 Nov",
+        "Bounced": 618,
+        "Clicks": 1651,
+        "Opens": 2871
+    },
+    {
+        "name": "19 Nov",
+        "Bounced": 330,
+        "Clicks": 3389,
+        "Opens": 2072
+    },
+    {
+        "name": "20 Nov",
+        "Bounced": 549,
+        "Clicks": 1686,
+        "Opens": 4334
+    },
+    {
+        "name": "21 Nov",
+        "Bounced": 419,
+        "Clicks": 1035,
+        "Opens": 2878
+    },
+    {
+        "name": "22 Nov",
+        "Bounced": 317,
+        "Clicks": 2540,
+        "Opens": 3014
+    },
+    {
+        "name": "23 Nov",
+        "Bounced": 721,
+        "Clicks": 3330,
+        "Opens": 3601
+    },
+    {
+        "name": "24 Nov",
+        "Bounced": 961,
+        "Clicks": 2204,
+        "Opens": 3357
+    },
+    {
+        "name": "25 Nov",
+        "Bounced": 426,
+        "Clicks": 2615,
+        "Opens": 2360
+    },
+    {
+        "name": "26 Nov",
+        "Bounced": 455,
+        "Clicks": 2921,
+        "Opens": 3647
+    },
+    {
+        "name": "27 Nov",
+        "Bounced": 614,
+        "Clicks": 2255,
+        "Opens": 4190
+    },
+    {
+        "name": "28 Nov",
+        "Bounced": 872,
+        "Clicks": 2010,
+        "Opens": 3232
+    },
+    {
+        "name": "29 Nov",
+        "Bounced": 868,
+        "Clicks": 2294,
+        "Opens": 4349
+    },
+    {
+        "name": "30 Nov",
+        "Bounced": 796,
+        "Clicks": 2329,
+        "Opens": 2394
+    },
+    {
+        "name": "01 Dec",
+        "Bounced": 409,
+        "Clicks": 2271,
+        "Opens": 3845
+    },
+    {
+        "name": "02 Dec",
+        "Bounced": 691,
+        "Clicks": 1814,
+        "Opens": 3768
+    },
+    {
+        "name": "03 Dec",
+        "Bounced": 669,
+        "Clicks": 1653,
+        "Opens": 3788
+    },
+    {
+        "name": "04 Dec",
+        "Bounced": 942,
+        "Clicks": 1086,
+        "Opens": 4294
+    },
+    {
+        "name": "05 Dec",
+        "Bounced": 986,
+        "Clicks": 2881,
+        "Opens": 2468
+    },
+    {
+        "name": "06 Dec",
+        "Bounced": 540,
+        "Clicks": 1517,
+        "Opens": 2224
+    },
+    {
+        "name": "07 Dec",
+        "Bounced": 769,
+        "Clicks": 2250,
+        "Opens": 3808
+    },
+    {
+        "name": "08 Dec",
+        "Bounced": 760,
+        "Clicks": 2356,
+        "Opens": 3054
+    },
+    {
+        "name": "09 Dec",
+        "Bounced": 531,
+        "Clicks": 1621,
+        "Opens": 3221
+    },
+    {
+        "name": "10 Dec",
+        "Bounced": 527,
+        "Clicks": 1493,
+        "Opens": 2425
+    },
+    {
+        "name": "11 Dec",
+        "Bounced": 669,
+        "Clicks": 2944,
+        "Opens": 4084
+    },
+    {
+        "name": "12 Dec",
+        "Bounced": 699,
+        "Clicks": 3271,
+        "Opens": 2686
+    },
+    {
+        "name": "13 Dec",
+        "Bounced": 998,
+        "Clicks": 3157,
+        "Opens": 3793
+    },
+    {
+        "name": "14 Dec",
+        "Bounced": 668,
+        "Clicks": 2849,
+        "Opens": 4285
+    },
+    {
+        "name": "15 Dec",
+        "Bounced": 646,
+        "Clicks": 2657,
+        "Opens": 3207
+    },
+    {
+        "name": "16 Dec",
+        "Bounced": 872,
+        "Clicks": 2055,
+        "Opens": 2643
+    },
+    {
+        "name": "17 Dec",
+        "Bounced": 789,
+        "Clicks": 1675,
+        "Opens": 2034
+    },
+    {
+        "name": "18 Dec",
+        "Bounced": 492,
+        "Clicks": 3003,
+        "Opens": 3712
+    },
+    {
+        "name": "19 Dec",
+        "Bounced": 671,
+        "Clicks": 3437,
+        "Opens": 2119
+    },
+    {
+        "name": "20 Dec",
+        "Bounced": 655,
+        "Clicks": 2698,
+        "Opens": 2158
+    },
+    {
+        "name": "21 Dec",
+        "Bounced": 670,
+        "Clicks": 2870,
+        "Opens": 4276
+    },
+    {
+        "name": "22 Dec",
+        "Bounced": 841,
+        "Clicks": 3043,
+        "Opens": 2782
+    },
+    {
+        "name": "23 Dec",
+        "Bounced": 916,
+        "Clicks": 1746,
+        "Opens": 4052
+    },
+    {
+        "name": "24 Dec",
+        "Bounced": 904,
+        "Clicks": 2963,
+        "Opens": 3547
+    },
+    {
+        "name": "25 Dec",
+        "Bounced": 869,
+        "Clicks": 2244,
+        "Opens": 3607
+    },
+    {
+        "name": "26 Dec",
+        "Bounced": 973,
+        "Clicks": 1829,
+        "Opens": 3450
+    },
+    {
+        "name": "27 Dec",
+        "Bounced": 797,
+        "Clicks": 1024,
+        "Opens": 3974
+    },
+    {
+        "name": "28 Dec",
+        "Bounced": 978,
+        "Clicks": 1663,
+        "Opens": 2775
+    },
+    {
+        "name": "29 Dec",
+        "Bounced": 377,
+        "Clicks": 1759,
+        "Opens": 2314
+    },
+    {
+        "name": "30 Dec",
+        "Bounced": 394,
+        "Clicks": 2341,
+        "Opens": 2377
+    },
+    {
+        "name": "31 Dec",
+        "Bounced": 757,
+        "Clicks": 1334,
+        "Opens": 3112
+    }
+]

@@ -1,0 +1,90 @@
+.placeholder::before {
+    content: attr(data-placeholder);
+    color: var(--ink-placeholder, #A9A5BC);
+    pointer-events: none;
+    height: 0;
+    float: left;
+}
+
+
+/* Show link href on hover using ::after */
+/* .ProseMirror a::after {
+    content: attr(href);
+    position: absolute;
+    left: 50%;
+    bottom: 100%;
+    transform: translate(-50%, 0);
+    background: #FFFFFF;
+    color: #000000;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 12px;
+    white-space: nowrap;
+    z-index: 10;
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+
+.ProseMirror a:hover::after {
+    opacity: 1;
+    transform: translate(-50%, -5px);
+} */
+
+
+.ProseMirror .fake-selection {
+    background: var(--ink-primary, #6D28D9);
+    color: #ffffff;
+    line-height: inherit;
+    display: inline !important;
+}
+
+.ProseMirror ::selection {
+    background-color: var(--ink-primary, #6D28D9);
+    color: #ffffff;
+}
+
+.ProseMirror .resize-handle {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: var(--ink-primary, #6D28D9);
+    border-radius: 3px;
+    z-index: 10;
+}
+
+
+.input-dropdown {
+    position: relative;
+}
+
+.input-dropdown::before {
+    content: attr(data-placeholder);
+    display: none;
+    padding-inline: 16px;
+    color: var(--ink-placeholder, #A9A5BC);
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    white-space: nowrap;
+    font-size: inherit;
+    font-family: inherit;
+}
+
+.input-dropdown.is-empty::before {
+    display: block;
+}
+
+
+.pm-variable-delete {
+    opacity: 0;
+    transition: opacity 0.15s ease;
+}
+
+.pm-variable:hover .pm-variable-delete {
+    opacity: 1;
+}

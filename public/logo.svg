@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" role="img" aria-label="Inkora">
+  <rect x="4" y="8" width="48" height="48" rx="12" fill="#6D28D9"/>
+  <path d="M28 15c5.3 7.1 9 12.6 9 17.3A9 9 0 1 1 19 32.3C19 27.6 22.7 22.1 28 15z" fill="#ffffff"/>
+  <circle cx="31.4" cy="34.1" r="3" fill="#6D28D9" opacity="0.35"/>
+  <text x="64" y="42" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif"
+        font-size="30" font-weight="700" fill="#211F2E" letter-spacing="0.5">Inkora</text>
+</svg>

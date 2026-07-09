@@ -1,0 +1,74 @@
+[
+    {
+        "name": "Jan",
+        "Bounced": 528,
+        "Clicks": 3055,
+        "Opens": 3606
+    },
+    {
+        "name": "Feb",
+        "Bounced": 635,
+        "Clicks": 1250,
+        "Opens": 2709
+    },
+    {
+        "name": "Mar",
+        "Bounced": 798,
+        "Clicks": 1626,
+        "Opens": 3744
+    },
+    {
+        "name": "Apr",
+        "Bounced": 327,
+        "Clicks": 1489,
+        "Opens": 2955
+    },
+    {
+        "name": "May",
+        "Bounced": 365,
+        "Clicks": 1948,
+        "Opens": 4358
+    },
+    {
+        "name": "Jun",
+        "Bounced": 449,
+        "Clicks": 2556,
+        "Opens": 4063
+    },
+    {
+        "name": "Jul",
+        "Bounced": 584,
+        "Clicks": 3004,
+        "Opens": 4209
+    },
+    {
+        "name": "Aug",
+        "Bounced": 529,
+        "Clicks": 2808,
+        "Opens": 4420
+    },
+    {
+        "name": "Sep",
+        "Bounced": 960,
+        "Clicks": 2604,
+        "Opens": 3382
+    },
+    {
+        "name": "Oct",
+        "Bounced": 580,
+        "Clicks": 3376,
+        "Opens": 2842
+    },
+    {
+        "name": "Nov",
+        "Bounced": 451,
+        "Clicks": 1506,
+        "Opens": 3241
+    },
+    {
+        "name": "Dec",
+        "Bounced": 836,
+        "Clicks": 1670,
+        "Opens": 3464
+    }
+]

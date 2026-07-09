@@ -1,0 +1,15 @@
+.parent {
+    position: relative;
+}
+
+.parent::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    outline: 1 dashed blue;
+    outline-offset: -2px;
+
+}

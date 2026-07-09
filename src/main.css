@@ -1,0 +1,349 @@
+/* ============================================================
+   Inkora design tokens
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    /* Brand palette */
+    --ink-primary: #6D28D9;
+    /* deep ink violet */
+    --ink-primary-strong: #5B21B6;
+    --ink-primary-soft: #EDE9FE;
+    --ink-accent: #0D9488;
+    /* teal accent */
+
+    /* Neutrals */
+    --ink-surface: #FFFFFF;
+    --ink-surface-alt: #F8F7FB;
+    --ink-border: #E4E2EC;
+    --ink-text: #211F2E;
+    --ink-text-muted: #6E6A80;
+    --ink-placeholder: #A9A5BC;
+
+    /* Shape & depth */
+    --ink-radius-sm: 6px;
+    --ink-radius-md: 10px;
+    --ink-radius-lg: 16px;
+    --ink-shadow-sm: 0 1px 2px rgba(33, 31, 46, 0.06);
+    --ink-shadow-md: 0 4px 12px rgba(33, 31, 46, 0.10);
+    --ink-shadow-lg: 0 12px 32px rgba(33, 31, 46, 0.16);
+
+    /* Typography — Inter via Google Fonts, system stack as fallback */
+    --ink-font-sans: "Inter", ui-sans-serif, -apple-system, "Segoe UI", Roboto,
+        "Helvetica Neue", Arial, sans-serif;
+    --ink-font-mono: ui-monospace, "Cascadia Code", Consolas,
+        "Liberation Mono", monospace;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--ink-font-sans);
+}
+
+body {
+    padding: 12px;
+    background-color: var(--ink-surface-alt);
+    color: var(--ink-text);
+}
+
+::selection {
+    background-color: var(--ink-primary);
+    color: #ffffff;
+}
+
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.parent {
+    position: relative;
+}
+
+.parent::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    outline: 1 dashed var(--ink-primary);
+    outline-offset: -2px;
+
+}
+
+/* ============================================================
+   Dark theme (shell only — toolbars and editor stay light for
+   content fidelity)
+   ============================================================ */
+
+:root[data-theme="dark"] {
+    --ink-surface: #232030;
+    --ink-surface-alt: #171520;
+    --ink-border: #3A3550;
+    --ink-text: #EDEBF6;
+    --ink-text-muted: #A5A0BD;
+    --ink-placeholder: #6E6A80;
+    --ink-primary-soft: #3A2B63;
+}
+
+/* ============================================================
+   Demo app shell
+   ============================================================ */
+
+.ink-app {
+    max-width: 1520px;
+    margin: 0 auto;
+    background: var(--ink-surface);
+    border: 1px solid var(--ink-border);
+    border-radius: var(--ink-radius-lg);
+    box-shadow: var(--ink-shadow-md);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100vh - 24px);
+}
+
+/* --- header --- */
+
+.ink-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 10px 20px;
+    border-bottom: 1px solid var(--ink-border);
+}
+
+.ink-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--ink-text);
+    letter-spacing: 0.2px;
+}
+
+.ink-doc-meta {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex: 1;
+    min-width: 0;
+}
+
+.ink-doc-title {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--ink-text);
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.ink-saved-hint {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+    color: #16A34A;
+    white-space: nowrap;
+}
+
+.ink-header-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.ink-header-history {
+    display: flex;
+    align-items: center;
+}
+
+.ink-cloud-ok {
+    display: flex;
+    align-items: center;
+    color: #16A34A;
+}
+
+.ink-share-btn {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    border: none;
+    background: var(--ink-primary);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: var(--ink-radius-md);
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+.ink-share-btn:hover {
+    background: var(--ink-primary-strong);
+}
+
+.ink-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: var(--ink-primary-soft);
+    color: var(--ink-primary);
+    font-size: 13px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+:root[data-theme="dark"] .ink-avatar {
+    color: #CDB9F5;
+}
+
+/* --- toolbars --- */
+
+.ink-toolbar-row {
+    background: #ffffff;
+    border-bottom: 1px solid var(--ink-border);
+    padding: 2px 12px;
+}
+
+/* --- body layout --- */
+
+.ink-body {
+    display: flex;
+    flex: 1;
+    min-height: 0;
+    background: var(--ink-surface-alt);
+}
+
+.ink-sidebar {
+    width: 190px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 18px 10px;
+    background: var(--ink-surface);
+    border-right: 1px solid var(--ink-border);
+}
+
+.ink-side-item {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    width: 100%;
+    padding: 9px 12px;
+    border: none;
+    border-radius: var(--ink-radius-sm);
+    background: transparent;
+    text-align: left;
+    font-size: 14px;
+    color: var(--ink-text-muted);
+    cursor: pointer;
+    transition: background 0.12s ease, color 0.12s ease;
+}
+
+.ink-side-item svg {
+    font-size: 19px;
+}
+
+.ink-side-item:hover {
+    background: var(--ink-primary-soft);
+    color: var(--ink-text);
+}
+
+.ink-side-item.active {
+    background: var(--ink-primary-soft);
+    color: var(--ink-primary);
+    font-weight: 600;
+    box-shadow: inset 3px 0 0 var(--ink-primary);
+}
+
+:root[data-theme="dark"] .ink-side-item.active {
+    color: #CDB9F5;
+    box-shadow: inset 3px 0 0 #8B5CF6;
+}
+
+/* --- editor area --- */
+
+.ink-editor-wrap {
+    flex: 1;
+    min-width: 0;
+    padding: 26px;
+    overflow: auto;
+}
+
+.ink-editor-card {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #ffffff;
+    /* card stays light in dark mode, so document text must not inherit
+       the light shell color */
+    color: #211F2E;
+    border: 1px solid var(--ink-border);
+    border-radius: var(--ink-radius-md);
+    box-shadow: var(--ink-shadow-sm);
+}
+
+.ink-card-stats {
+    text-align: right;
+    padding: 0 18px 12px;
+    font-size: 12px;
+    color: var(--ink-placeholder);
+}
+
+/* --- status bar --- */
+
+.ink-statusbar {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    padding: 10px 22px;
+    border-top: 1px solid var(--ink-border);
+    background: var(--ink-surface);
+    font-size: 13px;
+    color: var(--ink-text-muted);
+}
+
+.ink-statusbar strong {
+    color: var(--ink-text);
+    font-weight: 600;
+}
+
+.ink-autosaved {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: auto;
+    color: #16A34A;
+}
+
+.ink-theme-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: var(--ink-radius-sm);
+    background: transparent;
+    color: var(--ink-text-muted);
+    cursor: pointer;
+}
+
+.ink-theme-toggle:hover {
+    background: var(--ink-primary-soft);
+    color: var(--ink-text);
+}
